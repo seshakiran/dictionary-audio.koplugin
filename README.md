@@ -1,3 +1,5 @@
+[Current release notes and update guidance](RELEASE_NOTES.md)
+
 # Offline Dictionary Audio for KOReader
 
 English pronunciation recordings and Spanish pronunciation for KOReader dictionary popups on Android. **Dictionary Audio installs and works independently of PageScribe.** When both plugins are installed, PageScribe provides a convenient Audio shortcut.
