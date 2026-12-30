@@ -1,9 +1,9 @@
 <!-- plugin-news -->
-## What’s new in Dictionary Audio 0.4.2
+## What’s new in v0.4.2
 
-The App Store can identify this plugin and track updates. This version includes the Android fix for Spanish pronunciation playback.
+Version 0.4.2 adds marketplace metadata and update tracking. It includes 0.4.1's Spanish playback fix: clips are decoded from bounded temporary files on Android rather than seeking within large audio packs.
 
-[Changelog](CHANGELOG.md) · [Release details](RELEASE_NOTES.md) · [Setup and update notes](RELEASE_NOTES.md)
+[Changelog](CHANGELOG.md) · [Release details](https://github.com/seshakiran/dictionary-audio.koplugin/releases/tag/v0.4.2) · [Setup and update notes](RELEASE_NOTES.md)
 <!-- /plugin-news -->
 
 # Offline Dictionary Audio for KOReader
