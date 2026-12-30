@@ -1,5 +1,13 @@
 # Changelog
 
+<!-- plugin-release-f67c77d57d1a7aca1c18 -->
+## Dictionary Audio 0.4.2
+
+The App Store can identify this plugin and track updates. This version includes the Android fix for Spanish pronunciation playback.
+
+[Release details](RELEASE_NOTES.md)
+<!-- /plugin-release-f67c77d57d1a7aca1c18 -->
+
 ## 0.4.2 — community marketplace support
 
 - Document App Store installation, repository matching and updates.
